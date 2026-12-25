@@ -1,0 +1,50 @@
+# Vivado
+*.jou
+*.log
+*.str
+*.bit
+*.bin
+*.ltx
+*.dcp
+*.xpr
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+.Xil/
+vivado*.backup.*
+usage_statistics_webtalk.*
+webtalk*.log
+*.mcs
+*.prm
+
+# LiteX / Migen generated output
+build/
+csr.csv
+csr.json
+*.vcd
+*.fst
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Firmware build output
+*.o
+*.elf
+*.map
+*.lst
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
